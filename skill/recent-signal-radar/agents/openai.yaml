@@ -1,0 +1,4 @@
+interface:
+  display_name: "近期趋势情报雷达"
+  short_description: "Research recent signals and build cited intelligence briefs"
+  default_prompt: "Use $recent-signal-radar to research recent signals and produce an evidence-backed brief."
